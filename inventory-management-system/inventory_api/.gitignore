@@ -1,0 +1,49 @@
+# Backend (Elixir/Phoenix) - inventory_api
+inventory_api/_build/
+inventory_api/deps/
+inventory_api/*.ez
+inventory_api/*.beam
+inventory_api/config/*.secret.exs
+inventory_api/.elixir_ls/
+inventory_api/priv/static/
+inventory_api/erl_crash.dump
+inventory_api/npm-debug.log
+inventory_api/assets/node_modules/
+
+# Frontend (React) - inventory-ui
+inventory-ui/node_modules/
+inventory-ui/dist/
+inventory-ui/build/
+inventory-ui/.DS_Store
+inventory-ui/*.log
+inventory-ui/.env
+inventory-ui/.env.local
+inventory-ui/.env.production.local
+inventory-ui/.env.development.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

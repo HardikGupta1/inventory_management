@@ -1,0 +1,43 @@
+# Backend (Elixir/Phoenix)
+backend/_build/
+backend/deps/
+backend/*.ez
+backend/*.beam
+backend/config/*.secret.exs
+backend/.elixir_ls/
+backend/priv/static/
+backend/erl_crash.dump
+backend/npm-debug.log
+backend/assets/node_modules/
+
+# Frontend (React/Node)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.DS_Store
+frontend/*.log
+frontend/.env
+frontend/.env.local
+frontend/.env.production.local
+frontend/.env.development.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
